@@ -1,0 +1,6 @@
+{
+  "name": "Shop.Me",
+  "description": "An advanced online shopping application offering everything used in the daily life of people in Nepal, featuring local grocery staples, traditional clothing, kitchenware, custom Nepali event builders, and localized pricing/delivery management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
